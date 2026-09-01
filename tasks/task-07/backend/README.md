@@ -1,6 +1,6 @@
-# <img src="https://api.iconify.design/lucide:clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Session 8 — Task: To-Do List Management System
+# <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Session 8 — Task: To-Do List Management System
 
-## <img src="https://api.iconify.design/lucide:list.svg?color=%238A2BE2" width="24" align="top" /> Table of Contents
+## <img src="https://api.iconify.design/lucide/list.svg?color=%238A2BE2" width="24" align="top" /> Table of Contents
 1. [Overview](#-overview)
 2. [System Requirements](#-system-requirements)
 3. [Architecture & Technical Decisions](#-architecture--technical-decisions)
@@ -12,12 +12,12 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="24" align="top" /> Overview
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="24" align="top" /> Overview
 In this task, you will build a To-Do List Management API from scratch using Laravel. This is your opportunity to apply everything covered in today's session — migrations, models, controllers, routing, and Eloquent — independently and without guidance.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list-checks.svg?color=%238A2BE2" width="24" align="top" /> System Requirements
+## <img src="https://api.iconify.design/lucide/list-checks.svg?color=%238A2BE2" width="24" align="top" /> System Requirements
 You are required to build a RESTful API for a To-Do List system consisting of two modules:
 - **Category** — organizes tasks into groups
 - **Task** — represents a single to-do item belonging to a category
@@ -30,38 +30,38 @@ You are required to build a RESTful API for a To-Do List system consisting of tw
 
 ---
 
-## <img src="https://api.iconify.design/lucide:layout-template.svg?color=%238A2BE2" width="24" align="top" /> Architecture & Technical Decisions
+## <img src="https://api.iconify.design/lucide/layout-template.svg?color=%238A2BE2" width="24" align="top" /> Architecture & Technical Decisions
 This project was built focusing on clean architecture, maintainability, and standard Laravel best practices.
 
-### <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="20" align="top" /> Folder Structure & Developed Components
-*   <img src="https://api.iconify.design/lucide:map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`database/migrations/`**
+### <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="20" align="top" /> Folder Structure & Developed Components
+*   <img src="https://api.iconify.design/lucide/map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`database/migrations/`**
     *   *What:* Contains the schema definitions for `categories` and `tasks`.
     *   *Why:* Ensures database structures are version-controlled and reproducible across any environment without manually touching SQL.
-*   <img src="https://api.iconify.design/lucide:map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`database/seeders/`**
+*   <img src="https://api.iconify.design/lucide/map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`database/seeders/`**
     *   *What:* Contains `CategorySeeder` and `TaskSeeder`.
     *   *Why:* Instantly populates the database with realistic dummy data for testing and debugging.
-*   <img src="https://api.iconify.design/lucide:map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`app/Models/`**
+*   <img src="https://api.iconify.design/lucide/map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`app/Models/`**
     *   *What:* Contains `Category.php` and `Task.php`.
     *   *Why:* Defines the Eloquent ORM relationships (One-to-Many) and protects against mass-assignment vulnerabilities using the `$fillable` array.
-*   <img src="https://api.iconify.design/lucide:map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`app/Http/Controllers/`**
+*   <img src="https://api.iconify.design/lucide/map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`app/Http/Controllers/`**
     *   *What:* Contains `CategoryController` and `TaskController`.
     *   *Why:* Handles the core API routing logic, returning standardized JSON responses.
-*   <img src="https://api.iconify.design/lucide:map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`app/Http/Resources/`**
+*   <img src="https://api.iconify.design/lucide/map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`app/Http/Resources/`**
     *   *What:* Contains `CategoryResource` and `TaskResource`.
     *   *Why:* Acts as a transformation layer between the database and the JSON response.
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%238A2BE2" width="20" align="top" /> Why Form Requests (Validation Folder)?
-Instead of writing validation rules directly inside the Controller, validation was extracted into dedicated Form Request classes located at <img src="https://api.iconify.design/lucide:map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`app/Http/Requests/`**.
+### <img src="https://api.iconify.design/lucide/shield-check.svg?color=%238A2BE2" width="20" align="top" /> Why Form Requests (Validation Folder)?
+Instead of writing validation rules directly inside the Controller, validation was extracted into dedicated Form Request classes located at <img src="https://api.iconify.design/lucide/map-pin.svg?color=%238A2BE2" width="16" align="middle" /> **`app/Http/Requests/`**.
 *   **Separation of Concerns:** Controllers only handle receiving the request and returning the response. 
 *   **Automatic Error Handling:** Form Requests automatically intercept bad data before the controller even runs, instantly returning a standard `422 Unprocessable Entity` JSON error.
 
-### <img src="https://api.iconify.design/lucide:wrench.svg?color=%238A2BE2" width="20" align="top" /> External Tooling & Integration
+### <img src="https://api.iconify.design/lucide/wrench.svg?color=%238A2BE2" width="20" align="top" /> External Tooling & Integration
 *   **Apidog (API Documentation):** Used to generate beautiful, interactive documentation pages directly from the imported JSON collection, bridging the gap between backend and frontend.
 *   **Laravel Telescope (with Custom Vue UI):** An elegant debug assistant embedded directly into the application. This project utilizes a custom Vue 3 fork of the Telescope dashboard to monitor SQLite queries, catch exceptions, and inspect payloads in real-time.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:git-commit.svg?color=%238A2BE2" width="24" align="top" /> Request Lifecycle Architecture
+## <img src="https://api.iconify.design/lucide/git-commit.svg?color=%238A2BE2" width="24" align="top" /> Request Lifecycle Architecture
 
 ```mermaid
 %%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1e293b', 'primaryTextColor': '#f8f8f2', 'primaryBorderColor': '#8A2BE2', 'lineColor': '#8A2BE2', 'noteBkgColor': '#334155', 'noteTextColor': '#f8f8f2', 'noteBorderColor': '#8A2BE2'}}}%%
@@ -102,7 +102,7 @@ sequenceDiagram
 
 ---
 
-## <img src="https://api.iconify.design/lucide:database.svg?color=%238A2BE2" width="24" align="top" /> Database Entity-Relationship Diagram
+## <img src="https://api.iconify.design/lucide/database.svg?color=%238A2BE2" width="24" align="top" /> Database Entity-Relationship Diagram
 
 ```mermaid
 %%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1e293b', 'primaryTextColor': '#f8f8f2', 'primaryBorderColor': '#8A2BE2', 'lineColor': '#8A2BE2', 'noteBkgColor': '#334155', 'noteTextColor': '#f8f8f2', 'noteBorderColor': '#8A2BE2'}}}%%
@@ -131,7 +131,7 @@ erDiagram
 
 ---
 
-## <img src="https://api.iconify.design/lucide:settings.svg?color=%238A2BE2" width="24" align="top" /> Setup & Operations (Runbook)
+## <img src="https://api.iconify.design/lucide/settings.svg?color=%238A2BE2" width="24" align="top" /> Setup & Operations (Runbook)
 1. Clone the repository and navigate to the backend folder.
 2. Install dependencies: `composer install`
 3. Start the server: `php artisan serve`
@@ -140,7 +140,7 @@ erDiagram
 
 ---
 
-## <img src="https://api.iconify.design/lucide:file-json.svg?color=%238A2BE2" width="24" align="top" /> API Documentation
+## <img src="https://api.iconify.design/lucide/file-json.svg?color=%238A2BE2" width="24" align="top" /> API Documentation
 *For full payload examples and detailed endpoint constraints, see the exported Postman Collection.*
 
 ### Categories Module (`/api/categories`)
@@ -157,7 +157,7 @@ erDiagram
 *   `PUT /tasks/{id}` - Updates an existing task.
 *   `DELETE /tasks/{id}` - Permanently removes the task.
 
-### <img src="https://api.iconify.design/lucide:alert-circle.svg?color=%238A2BE2" width="20" align="top" /> Error Handling
+### <img src="https://api.iconify.design/lucide/alert-circle.svg?color=%238A2BE2" width="20" align="top" /> Error Handling
 | Status Code | Description & Resolution |
 | :--- | :--- |
 | **`200 OK`** | Request succeeded. |
@@ -168,9 +168,9 @@ erDiagram
 
 ---
 
-## <img src="https://api.iconify.design/lucide:download.svg?color=%238A2BE2" width="24" align="top" /> Postman Collection
+## <img src="https://api.iconify.design/lucide/download.svg?color=%238A2BE2" width="24" align="top" /> Postman Collection
 A fully configured Postman Collection JSON file has been generated for this project. 
-<img src="https://api.iconify.design/lucide:arrow-right.svg?color=%238A2BE2" width="16" align="middle" /> **File:** `ToDoList_Postman_Collection.json`
+<img src="https://api.iconify.design/lucide/arrow-right.svg?color=%238A2BE2" width="16" align="middle" /> **File:** `ToDoList_Postman_Collection.json`
 
 **How to Import to Apidog:**
 1. Open Apidog and click **Import Data**.

@@ -26,7 +26,7 @@ Every folder under `tasks/` corresponds to a single session. Each session contai
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Structure
 
 ```
 threedos-backend/
@@ -64,7 +64,7 @@ Each `task-XX` folder is self-contained. The `task.md` file describes the assign
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list-todo.svg?color=%238A2BE2" width="24" align="top" /> Task Index
+## <img src="https://api.iconify.design/lucide/list-todo.svg?color=%238A2BE2" width="24" align="top" /> Task Index
 
 | Task Folder | Task Name | Tech / Format | Notes |
 | ----------- | --------- | ------------- | ----- |
@@ -78,13 +78,13 @@ Each `task-XX` folder is self-contained. The `task.md` file describes the assign
 
 ---
 
-## <img src="https://api.iconify.design/lucide:building-2.svg?color=%238A2BE2" width="24" align="top" /> About ThreeDOS
+## <img src="https://api.iconify.design/lucide/building-2.svg?color=%238A2BE2" width="24" align="top" /> About ThreeDOS
 
 ThreeDOS is a student-run initiative that replicates the structure and expectations of a professional software company. Members are assigned to functional departments (backend, frontend, design, product) and deliver real work under real constraints. The goal is to close the gap between academic learning and industry readiness.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:user.svg?color=%238A2BE2" width="24" align="top" /> Author
+## <img src="https://api.iconify.design/lucide/user.svg?color=%238A2BE2" width="24" align="top" /> Author
 
 **Ahmed Elsayed**
 Backend Development Delegate @ ThreeDOS

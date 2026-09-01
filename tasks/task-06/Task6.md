@@ -1,12 +1,12 @@
-# <img src="https://api.iconify.design/lucide:clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Task 06: Doctorna REST API
+# <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Task 06: Doctorna REST API
 
-## <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="24" align="top" /> Brief
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="24" align="top" /> Brief
 
 Build a team project of your own idea that satisfies the given requirements. The team chose to build **Doctorna** — a clinic management and medical appointment booking REST API built entirely in Vanilla PHP — no frameworks, no Laravel, no Symfony.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list-checks.svg?color=%238A2BE2" width="24" align="top" /> Project Requirements
+## <img src="https://api.iconify.design/lucide/list-checks.svg?color=%238A2BE2" width="24" align="top" /> Project Requirements
 
 ### 1. General Rules
 
@@ -37,15 +37,15 @@ The project must include the following features:
 
 ---
 
-## <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%238A2BE2" width="24" align="top" /> Deliverable
+## <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%238A2BE2" width="24" align="top" /> Deliverable
 
 This task was completed by building the Doctorna project as a team — a real-world, production-grade PHP REST API that satisfies all the above requirements.
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 ---
 
-## <img src="https://api.iconify.design/lucide:layers.svg?color=%238A2BE2" width="24" align="top" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%238A2BE2" width="24" align="top" /> Tech Stack
 
 | Layer | Technology |
 | ----- | ---------- |
@@ -57,7 +57,7 @@ This task was completed by building the Doctorna project as a team — a real-wo
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Project Structure
 
 ```
 /
@@ -72,10 +72,10 @@ This task was completed by building the Doctorna project as a team — a real-wo
 
 ---
 
-## <img src="https://api.iconify.design/lucide:link.svg?color=%238A2BE2" width="24" align="top" /> Repository
+## <img src="https://api.iconify.design/lucide/link.svg?color=%238A2BE2" width="24" align="top" /> Repository
 
 > **Original Repository (by Rawan Ahmed):**
-> <img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[RawanAhmed00/doctorna](https://github.com/RawanAhmed00/doctorna)**
+> <img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[RawanAhmed00/doctorna](https://github.com/RawanAhmed00/doctorna)**
 
 > **Forked Repository:**
-> <img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[AhmedTyson/doctorna](https://github.com/AhmedTyson/doctorna)**
+> <img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[AhmedTyson/doctorna](https://github.com/AhmedTyson/doctorna)**

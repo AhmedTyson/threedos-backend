@@ -1,6 +1,6 @@
-# <img src="https://api.iconify.design/lucide:clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Task 04: Organizo Platform
+# <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Task 04: Organizo Platform
 
-## <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="24" align="top" /> Brief
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="24" align="top" /> Brief
 
 Organizo is a web-based productivity platform that helps users organize their work by grouping tasks into projects.
 
@@ -10,12 +10,12 @@ Every task belongs to exactly one project, and a project can contain many tasks.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%238A2BE2" width="24" align="top" /> Deliverables
+## <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%238A2BE2" width="24" align="top" /> Deliverables
 
 ### Q1: ERD
 > **Objective:** Draw the Entity Relationship Diagram for the Organizo system.
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 Here are the architectural diagrams I designed to model the Organizo platform:
 
@@ -35,10 +35,10 @@ Here are the architectural diagrams I designed to model the Organizo platform:
 ### Q2: Database
 > **Objective:** Create the full database with all tables, constraints, and the correct data types. For the columns that have a fixed set of possible values — search for the data type in MySQL and use it where it applies.
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 The database schema is complete and matches the physical ERD above. The final SQL export with all tables, constraints, and exact types is available here:
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/database/organizo_platform.sql`](backend/database/organizo_platform.sql)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/database/organizo_platform.sql`](backend/database/organizo_platform.sql)**
 
 ---
 
@@ -48,7 +48,7 @@ The database schema is complete and matches the physical ERD above. The final SQ
 > - Receives all task fields and inserts a new task linked to that project
 > - Uses prepared statements and placeholders to prevent SQL injection
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 The CRUD operations for both projects and tasks are implemented using PDO prepared statements.
 - **Project Creation:** [`backend/actions/create-project.php`](backend/actions/create-project.php)
@@ -59,7 +59,7 @@ The CRUD operations for both projects and tasks are implemented using PDO prepar
 ### Q4: Fetch User Data
 > **Objective:** Write a PHP code snippet using PDO that fetches all projects belonging to a specific user, along with all the tasks inside each project. The result should come back in a single joined query. (in human readable way)
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 Fetching of user-specific data is implemented with optimized JOIN queries to retrieve task counts and project details in single requests.
 - **Projects & Task Count:** [`backend/projects.php`](backend/projects.php)
@@ -73,7 +73,7 @@ Fetching of user-specific data is implemented with optimized JOIN queries to ret
 > - Returns all non-archived tasks for that user matching the given priority
 > - Uses prepared statements and placeholders
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 The task filtering is implemented using a custom PHP function that processes the fetched task array based on a `GET` parameter.
 - **Filter Logic:** [`backend/dashboard.php`](backend/dashboard.php) (See `filterTasksByPriority` function)

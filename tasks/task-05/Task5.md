@@ -1,6 +1,6 @@
-# <img src="https://api.iconify.design/lucide:clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Task 05: Airline Management System
+# <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Task 05: Airline Management System
 
-## <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="24" align="top" /> Brief
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="24" align="top" /> Brief
 
 An airline company needs a database to manage its operations. The system stores information about airlines, including an airline ID, airline name, address, contact person, phone number, and current balance. Each airline employs many employees, and for every employee, the system stores an employee ID, name, birth date, gender, position, and the airline they work for.
 
@@ -12,12 +12,12 @@ The airline also records financial transactions. Each transaction has a transact
 
 ---
 
-## <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%238A2BE2" width="24" align="top" /> Deliverables
+## <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%238A2BE2" width="24" align="top" /> Deliverables
 
 ### Part 1: ERD
 > **Objective:** Design an ERD based on this case study, showing all entities, attributes and relationships.
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 Here are the architectural diagrams designed to model the Airline Management System:
 
@@ -35,7 +35,7 @@ Here are the architectural diagrams designed to model the Airline Management Sys
 ### Part 2: PHP PDO REST API
 > **Objective:** Build a complete RESTful API with the following endpoints, using PDO prepared statements, try-catch error handling, proper status codes, and JSON responses.
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 #### Airlines
 - `GET /airlines` -- Get all airlines
@@ -73,13 +73,13 @@ Here are the architectural diagrams designed to model the Airline Management Sys
 - `DELETE /crews?id=` -- Disband crew
 
 **Source code:**
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/`](backend/)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/`](backend/)**
 
 **Database schema:**
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/database/airline_db.sql`](backend/database/airline_db.sql)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/database/airline_db.sql`](backend/database/airline_db.sql)**
 
 **Postman collection:**
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/Airline Management System API.postman_collection.json`](backend/Airline%20Management%20System%20API.postman_collection.json)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/Airline Management System API.postman_collection.json`](backend/Airline%20Management%20System%20API.postman_collection.json)**
 
 ---
 

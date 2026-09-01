@@ -29,7 +29,7 @@ Welcome to the **Conference Case Study 1 (Team 2)** project repository! **Itiner
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Structure
 
 ```text
 Team2-Conference-Project/
@@ -44,7 +44,7 @@ Each `fullstack/Backend` folder is self-contained Laravel API; `fullstack/Fronte
 
 ---
 
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%238A2BE2" width="24" align="top" /> Key Features & Highlights
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%238A2BE2" width="24" align="top" /> Key Features & Highlights
 
 | Area | Stack | Highlights |
 |------|-------|------------|
@@ -53,7 +53,7 @@ Each `fullstack/Backend` folder is self-contained Laravel API; `fullstack/Fronte
 
 ---
 
-## <img src="https://api.iconify.design/lucide:rocket.svg?color=%238A2BE2" width="24" align="top" /> Quick Start Guide
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%238A2BE2" width="24" align="top" /> Quick Start Guide
 
 ### 1. Backend Setup (`fullstack/Backend/`)
 
@@ -101,7 +101,7 @@ php -S 127.0.0.1:8080
 
 ---
 
-## <img src="https://api.iconify.design/lucide:flask-conical.svg?color=%238A2BE2" width="24" align="top" /> Testing & Verification
+## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%238A2BE2" width="24" align="top" /> Testing & Verification
 
 ```bash
 cd fullstack/Backend
@@ -111,7 +111,7 @@ php artisan test                        # All feature & unit tests (52 classes)
 
 ---
 
-## <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="24" align="top" /> Documentation
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="24" align="top" /> Documentation
 
 All project documentation lives in the **[`wiki/`](wiki/Home.md)** folder:
 
@@ -127,13 +127,13 @@ All project documentation lives in the **[`wiki/`](wiki/Home.md)** folder:
 
 ---
 
-## <img src="https://api.iconify.design/lucide:building-2.svg?color=%238A2BE2" width="24" align="top" /> About Conference
+## <img src="https://api.iconify.design/lucide/building-2.svg?color=%238A2BE2" width="24" align="top" /> About Conference
 
 **Conference Case Study 1 — Team 2** is a student-run fullstack initiative replicating professional software company structure. Like **ThreeDOS**, members are assigned to functional departments (backend, frontend, product) and deliver under real constraints. **Itinera** was built as the luxury travel orchestration platform case study: Laravel 12 REST API (213 `api/*` routes, 120+ documented endpoints) + vanilla JS frontend (GSAP 3.12), deployed as two Railway services with Docker dual-role image. Goal: close gap between academic learning and industry readiness — same mission as ThreeDOS, scoped to conference deliverable.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:users.svg?color=%238A2BE2" width="24" align="top" /> Team
+## <img src="https://api.iconify.design/lucide/users.svg?color=%238A2BE2" width="24" align="top" /> Team
 
 **Ahmed Elsayed** — Fullstack / Backend Delegate @ Conference Team 2 — [github.com/AhmedTyson](https://github.com/AhmedTyson)
 
@@ -141,6 +141,6 @@ Conference Team 2 — Fullstack Application Monorepo · [Team2-Conference-Projec
 
 ---
 
-## <img src="https://api.iconify.design/lucide:scale.svg?color=%238A2BE2" width="24" align="top" /> License
+## <img src="https://api.iconify.design/lucide/scale.svg?color=%238A2BE2" width="24" align="top" /> License
 
 MIT — Internal Case Study Deliverable, Team 2.

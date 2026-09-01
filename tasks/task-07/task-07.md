@@ -1,19 +1,19 @@
-# <img src="https://api.iconify.design/lucide:clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Task 07: To-Do List Management System
+# <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%238A2BE2" width="32" align="top" /> Task 07: To-Do List Management System
 
-## <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="24" align="top" /> Brief
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="24" align="top" /> Brief
 
 A RESTful API for a To-Do List system built with Laravel. The system consists of two modules — **Category** (organizes tasks into groups) and **Task** (individual to-do items belonging to a category).
 
-> <img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **Full documentation:** [`backend/README.md`](backend/README.md)
+> <img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **Full documentation:** [`backend/README.md`](backend/README.md)
 
 ---
 
-## <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%238A2BE2" width="24" align="top" /> Deliverables
+## <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%238A2BE2" width="24" align="top" /> Deliverables
 
 ### Module 1: Categories
 > **Objective:** Full CRUD for categories with validation.
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 | Endpoint | Method | Description |
 |----------|--------|-------------|
@@ -28,15 +28,15 @@ A RESTful API for a To-Do List system built with Laravel. The system consists of
 - `description` — nullable, string, max 500
 
 **Source code:**
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/app/Http/Controllers/CategoryController.php`](backend/app/Http/Controllers/CategoryController.php)**
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/app/Models/Category.php`](backend/app/Models/Category.php)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/app/Http/Controllers/CategoryController.php`](backend/app/Http/Controllers/CategoryController.php)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/app/Models/Category.php`](backend/app/Models/Category.php)**
 
 ---
 
 ### Module 2: Tasks
 > **Objective:** Full CRUD for tasks linked to categories.
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
 | Endpoint | Method | Description |
 |----------|--------|-------------|
@@ -54,21 +54,21 @@ A RESTful API for a To-Do List system built with Laravel. The system consists of
 - `is_completed` — boolean
 
 **Source code:**
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/app/Http/Controllers/TaskController.php`](backend/app/Http/Controllers/TaskController.php)**
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/app/Models/Task.php`](backend/app/Models/Task.php)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/app/Http/Controllers/TaskController.php`](backend/app/Http/Controllers/TaskController.php)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/app/Models/Task.php`](backend/app/Models/Task.php)**
 
 ---
 
 ### Postman Collection
 > **Objective:** Complete Postman collection with all endpoints organized and named clearly.
 
-**Status:** Completed <img src="https://api.iconify.design/lucide:check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
+**Status:** Completed <img src="https://api.iconify.design/lucide/check-circle-2.svg?color=%2310b981" width="18" align="text-bottom" />
 
-<img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/ToDoList_Postman_Collection.json`](backend/ToDoList_Postman_Collection.json)**
+<img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[`backend/ToDoList_Postman_Collection.json`](backend/ToDoList_Postman_Collection.json)**
 
 ---
 
-## <img src="https://api.iconify.design/lucide:layers.svg?color=%238A2BE2" width="24" align="top" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%238A2BE2" width="24" align="top" /> Tech Stack
 
 | Layer | Technology |
 | ----- | ---------- |
@@ -81,7 +81,7 @@ A RESTful API for a To-Do List system built with Laravel. The system consists of
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Project Structure
 
 ```
 backend/
@@ -117,7 +117,7 @@ backend/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:database.svg?color=%238A2BE2" width="24" align="top" /> Database Schema
+## <img src="https://api.iconify.design/lucide/database.svg?color=%238A2BE2" width="24" align="top" /> Database Schema
 
 ### Categories Table
 | Column | Type | Constraints |
@@ -142,9 +142,9 @@ backend/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:link.svg?color=%238A2BE2" width="24" align="top" /> Repository
+## <img src="https://api.iconify.design/lucide/link.svg?color=%238A2BE2" width="24" align="top" /> Repository
 
-> <img src="https://api.iconify.design/lucide:corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[AhmedTyson/threedos-backend — `tasks/task-07/`](https://github.com/AhmedTyson/threedos-backend/tree/main/tasks/task-07)**
+> <img src="https://api.iconify.design/lucide/corner-down-right.svg?color=%238A2BE2" width="18" align="text-bottom" /> **[AhmedTyson/threedos-backend — `tasks/task-07/`](https://github.com/AhmedTyson/threedos-backend/tree/main/tasks/task-07)**
 
 ---
 
